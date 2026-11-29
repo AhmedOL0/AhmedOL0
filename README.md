@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://ahmedol0.github.io"><strong>Portfolio</strong></a> ·
+  <a href="https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_EN.pdf">CV</a> ·
   <a href="https://github.com/AhmedOL0/ProcureFlow">ProcureFlow</a> ·
   <a href="https://www.linkedin.com/in/ahmed-ouarrali">LinkedIn</a> ·
   <a href="mailto:ahmedouarrali12@gmail.com">Email</a>
@@ -13,59 +14,111 @@
 
 ---
 
-I build full-stack products with executable guarantees: typed contracts, tests that fail the build, and pipelines that run the suite.
+Java 21 / Spring Boot engineer. I build backends and the Angular or React interfaces that use them, with typed contracts, tests that gate the build, and deployments that can be rolled back.
 
-I'm in my final year at ENSIASD and looking for a **PFE internship (February-June 2027)** in backend, full-stack or QA automation, in Morocco or Europe, on-site or remote.
+Final-year software engineering student at **ENSIASD, Ibn Zohr University** (graduating 2027). Looking for a **final-year engineering internship (PFE), February-June 2027**, in backend or full-stack, in Morocco or Europe, on-site or remote. Test automation is part of how I ship, not a separate track.
 
 | Dossier | |
 | :--- | :--- |
-| **Role** | PFE candidate · full-stack engineer |
-| **Focus** | Java 21 / Spring Boot · Angular / React · QA automation |
+| **Role** | PFE candidate · backend / full-stack engineer |
+| **Focus** | Java 21 / Spring Boot · Angular / React · test automation |
 | **Location** | Morocco · UTC+1 · remote-friendly |
 | **Status** | Open for PFE · February-June 2027 |
 
-## Currently building
+## Experience
 
-**[ProcureFlow](https://github.com/AhmedOL0/ProcureFlow)** · multi-tenant B2B procurement platform. Requests, approvals, budgets, invoices, tenant isolation and an AI copilot.
+**Zorium · Full-Stack Developer Intern** · Jun-Sep 2026 · Agadir
 
-`Spring Boot` `Angular` `PostgreSQL` `MongoDB` `JWT rotation` `Docker`
+OdemLab skincare commerce platform, team of four. Backend order flow, storefront and back-office, Flyway migrations and admin notifications.
+
+**MOUSSA SOFT · Full-Stack Developer Intern** · Jul-Sep 2025 · Remote
+
+MediCare clinic management: specialty search, online booking, schedules and patient records across patient, doctor and admin roles. Slot checks prevent double bookings at write time.
+
+**MOUSSA SOFT · Embedded Developer Intern** · Mar-Jun 2024 · Agadir
+
+Cane counting system with ESP8266, laser sensor, OLED display and a PHP/MySQL Wi-Fi dashboard.
+
+**Univers Architecture Maroc · QA Automation Intern** · Jun-Aug 2023
+
+Replaced manual tests with Selenium suites replayed on every release, with one change point per UI change.
 
 ## Selected work
 
-| Project | My contribution | Stack | Dossier |
-| :--- | :--- | :--- | :--- |
-| **OdemLab** | Backend business modules and order flow; web storefront and back-office. Mobile app and AI diagnosis by teammates. | Spring Boot · Next.js/React · PostgreSQL/Redis · GCP | [Case study](https://ahmedol0.github.io/#case-odemlab) |
-| **ProcureFlow** | Full-stack: multi-tenant requests, approvals, budgets, tenant isolation and the AI copilot. | Spring Boot · Angular · PostgreSQL/MongoDB · JWT | [Case study](https://ahmedol0.github.io/#case-procureflow) · [Repo](https://github.com/AhmedOL0/ProcureFlow) |
-| **Smart Campus** | Flutter mobile: QR room sheets, AR view, timetable, bookings, announcements and incidents across three roles. Team of four. | Flutter · Firebase/Firestore · ARCore/ARKit | [Case study](https://ahmedol0.github.io/#case-smart-campus) |
+### OdemLab
+
+**Zorium internship · team of four · 2026**
+
+Skincare commerce platform: backend business modules, web storefront and back-office. Mobile app and AI diagnosis by teammates.
+
+- **What I owned:** server-side pricing, order state machine, idempotency; storefront, product page and admin screens; Flyway migrations and admin notifications.
+- **Engineering evidence:** OpenAPI-generated frontend types with CI failing on drift; Flyway migrations replay from an empty database with duplicate-version protection.
+
+`Spring Boot` `Next.js/React` `PostgreSQL/Redis` `OpenAPI` `Flyway` `GCP`
+
+[Case study →](https://ahmedol0.github.io/#case-odemlab)
+
+### ProcureFlow
+
+**Full-stack · v0.1.0 · 2026**
+
+Multi-tenant B2B procurement platform: suppliers, requests, approvals, budgets, orders and invoices, with an AI copilot that cites workspace data.
+
+- **What I owned:** tenant isolation, stepped approval workflow with bounded delegation, atomic budget reservation, JWT refresh-token rotation.
+- **Engineering evidence:** cross-tenant access returns 404, never 403; 236 integration tests plus 87 unit/ArchUnit tests; JaCoCo line and branch floors enforced in CI; frontend types generated from the API contract.
+
+`Spring Boot` `Angular` `PostgreSQL/MongoDB` `JWT rotation` `Docker`
+
+[Repository →](https://github.com/AhmedOL0/ProcureFlow) · [Architecture →](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md) · [Tenant isolation →](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md)
+
+### Smart Campus
+
+**Team of four · 2026**
+
+Flutter campus app with QR room sheets, an AR view, timetable, bookings, moderated announcements and incident reports across three roles.
+
+`Flutter` `Firebase/Firestore` `ARCore/ARKit`
+
+[Case study →](https://ahmedol0.github.io/#case-smart-campus)
 
 The full set of seven project dossiers is on the [portfolio](https://ahmedol0.github.io/#work).
 
+## Proof
+
+- **Public code:** ProcureFlow is a public repository with architecture decisions, tenant-isolation documentation, contract CI and integration tests.
+- **Private projects:** OdemLab and Smart Campus do not have public repositories; their case studies document my role, architecture and quality evidence.
+- **Portfolio quality gates:** 596 Playwright checks across Chromium, Firefox, WebKit and mobile Chrome; 0 serious/critical axe violations; local Lighthouse baseline of 100/100 unthrottled and 89/100 under mobile throttling; crawlable no-JS fallback.
+
+[Open the portfolio →](https://ahmedol0.github.io)
+
 ## How I build
 
-- **Contracts first**: OpenAPI-generated frontend types, server-side pricing and totals, explicit error states.
-- **Tests gate the build**: JUnit 5, Testcontainers, ArchUnit and Playwright in CI. No "works on my machine".
-- **Accessible by default**: semantic HTML, visible focus, reduced motion, 44px targets and layouts from 320px to desktop.
-- **Evidence over claims**: the portfolio labels my contribution versus teammates' work; no invented metrics, demos or screenshots.
+- **Contracts first:** OpenAPI-generated frontend types, server-side pricing and totals, explicit error states.
+- **Tests gate the build:** JUnit 5, Testcontainers, ArchUnit and Playwright in CI.
+- **Deploy with a rollback path:** Docker builds, Cloud Run revisions and health checks; zero-downtime deploys.
+- **Accessible by default:** semantic HTML, visible focus, reduced motion, 44px targets and layouts from 320px to desktop.
+- **Evidence over claims:** each case study separates my contribution from teammates' work and states what was verified.
 
 ## Toolbox
 
-| Backend | Frontend and mobile | Delivery and quality |
-| :--- | :--- | :--- |
-| Java 21 · Spring Boot · Spring Security · PostgreSQL · MongoDB · Redis · Flyway · OpenAPI | Angular · React · Next.js · TypeScript · Flutter · Firebase | Docker · Google Cloud Run · GitHub Actions · Playwright · JUnit 5 · Testcontainers · ArchUnit |
+- **Backend:** Java 21 · Spring Boot · Spring Security · PostgreSQL · MongoDB · Redis · Flyway · OpenAPI
+- **Frontend and mobile:** Angular · React · Next.js · TypeScript · Flutter · Firebase
+- **Delivery and quality:** Docker · Google Cloud Run · GitHub Actions · Playwright · JUnit 5 · Testcontainers · ArchUnit
 
-## Evidence
+## Education
 
-The portfolio ships **7 project dossiers**, **596 Playwright checks** across Chromium, Firefox, WebKit and mobile Chrome, a crawlable no-JS fallback, and a clean Lighthouse baseline. [Open it](https://ahmedol0.github.io).
+- **ENSIASD, Ibn Zohr University** · Engineering cycle, Software Engineering · 2024-2027
+- **EST Oujda** · DUT, Embedded Computer Engineering · 2022-2024 · with honors
 
-**CVs:** Full-Stack [EN](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_EN.pdf) / [FR](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_FR.pdf) · QA [EN](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_EN.pdf) / [FR](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_FR.pdf)
+## CV
+
+**Full-Stack:** [English](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_EN.pdf) / [Français](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_FR.pdf)<br>
+**QA-focused roles:** [English](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_EN.pdf) / [Français](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_FR.pdf)
 
 ## Contact
 
-- **Portfolio**: [ahmedol0.github.io](https://ahmedol0.github.io)
-- **Email**: [ahmedouarrali12@gmail.com](mailto:ahmedouarrali12@gmail.com)
-- **LinkedIn**: [ahmed-ouarrali](https://www.linkedin.com/in/ahmed-ouarrali)
-- **GitHub**: [AhmedOL0](https://github.com/AhmedOL0)
+[Portfolio](https://ahmedol0.github.io) · [Email](mailto:ahmedouarrali12@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-ouarrali) · [GitHub](https://github.com/AhmedOL0)
 
 ---
 
-<p align="center"><sub>Backend-leaning, product-minded. Evidence over claims.</sub></p>
+<p align="center"><sub>Java/Spring Boot backend, product-minded. Evidence over claims.</sub></p>
