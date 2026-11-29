@@ -60,7 +60,7 @@ Skincare commerce platform: backend business modules, web storefront and back-of
 
 ### ProcureFlow
 
-**Full-stack · v0.1.0 · 2026**
+**Full-stack · [v0.1.0](https://github.com/AhmedOL0/ProcureFlow/tree/v0.1.0) · 2026**
 
 Multi-tenant B2B procurement platform: suppliers, requests, approvals, budgets, orders and invoices, with an AI copilot that cites workspace data.
 
@@ -69,7 +69,7 @@ Multi-tenant B2B procurement platform: suppliers, requests, approvals, budgets, 
 
 `Spring Boot` `Angular` `PostgreSQL/MongoDB` `JWT rotation` `Docker`
 
-[Repository →](https://github.com/AhmedOL0/ProcureFlow) · [Architecture →](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md) · [Tenant isolation →](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md)
+[Repository →](https://github.com/AhmedOL0/ProcureFlow) · [Architecture →](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md) · [Tenant isolation →](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md) · [Tests →](https://github.com/AhmedOL0/ProcureFlow/tree/main/backend/src/test/java/com/procureflow) · [CI →](https://github.com/AhmedOL0/ProcureFlow/actions)
 
 ### Smart Campus
 
