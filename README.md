@@ -60,7 +60,7 @@ Skincare commerce platform: backend business modules, web storefront and back-of
 
 ### ProcureFlow
 
-**Full-stack · [v0.1.0](https://github.com/AhmedOL0/ProcureFlow/tree/v0.1.0) · 2026**
+**Full-stack · [v0.1.0](https://github.com/AhmedOL0/ProcureFlow/releases/tag/v0.1.0) · 2026**
 
 Multi-tenant B2B procurement platform: suppliers, requests, approvals, budgets, orders and invoices, with an AI copilot that cites workspace data.
 
