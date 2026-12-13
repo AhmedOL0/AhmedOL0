@@ -19,103 +19,100 @@
 
 ---
 
-Java 21 / Spring Boot engineer. I build backends and the Angular or React interfaces that use them, with typed contracts, tests that gate the build, and deployments that can be rolled back.
+I'm Ahmed Ouarrali, in my final year of software engineering at ENSIASD, Ibn Zohr University. I graduate in 2027 and I'm looking for a final-year internship (PFE) from February to June 2027. I'm based in Morocco, UTC+1, and I'm open to backend or full-stack work in Morocco or Europe, on-site or remote.
 
-Final-year software engineering student at **ENSIASD, Ibn Zohr University** (graduating 2027). Looking for a **final-year engineering internship (PFE), February-June 2027**, in backend or full-stack, in Morocco or Europe, on-site or remote. Test automation is part of how I ship, not a separate track.
+Most of my work is Java and Spring Boot on the backend, with Angular or React on the front. I've also done QA automation, so testing is part of how I work rather than something I add at the end. My portfolio and CVs are in English and French.
 
-## Selected work
+Outside code, I train at a martial arts gym and keep small projects on GitHub.
+
+## Projects I want to talk about
 
 ### ProcureFlow
 
-**Solo full-stack · 52 days · 340+ commits · [v0.1.0](https://github.com/AhmedOL0/ProcureFlow/releases/tag/v0.1.0) tagged 29 November 2026 · unsigned RC**
+I built ProcureFlow on my own over 52 days (340+ commits). It's a multi-tenant procurement platform with suppliers, purchase requests, approvals, budgets, orders, invoices, and an AI copilot that answers with citations from the workspace.
 
-Multi-tenant B2B procurement platform: suppliers, requests, approvals, budgets, orders and invoices, with an AI copilot that cites workspace data.
+The part I'm most proud of is tenant isolation. A cross-tenant request gets a 404, not a 403 that confirms the record exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
 
-- **What I owned:** tenant isolation, stepped approval workflow with bounded delegation, atomic budget reservation, JWT refresh-token rotation.
-- **Engineering evidence at v0.1.0:** cross-tenant access returns 404, never 403; 236 integration + 87 unit/ArchUnit tests; JaCoCo line and branch floors enforced in CI; Angular types generated from the API contract.
-- **Current main:** post-tag hardening and Java 25 LTS / Spring Boot 4.1 modernization; the suite now reports 247 integration + 90 unit/ArchUnit tests. No newer tag or release candidate exists.
+v0.1.0 is a tagged, unsigned release candidate from 29 November 2026. At that tag the backend had 236 integration tests and 87 unit/ArchUnit tests, with JaCoCo line and branch minimums enforced in CI. Since then, main has moved to Java 25 LTS and Spring Boot 4.1 and now reports 247 integration tests and 90 unit/ArchUnit tests. There is no newer tag or release candidate.
 
 `Spring Boot` `Angular` `PostgreSQL/MongoDB` `JWT rotation` `Docker`
 
-[Case study + 59-second demo →](https://ahmedol0.github.io/work/procureflow/) · [Repository →](https://github.com/AhmedOL0/ProcureFlow) · [Architecture →](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md) · [Tenant isolation →](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md) · [Tests →](https://github.com/AhmedOL0/ProcureFlow/tree/main/backend/src/test/java/com/procureflow) · [CI →](https://github.com/AhmedOL0/ProcureFlow/actions)
+[Case study and 59-second demo](https://ahmedol0.github.io/work/procureflow/) · [Repository](https://github.com/AhmedOL0/ProcureFlow)<br>
+[Architecture](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md) · [Tenant isolation](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md) · [Tests](https://github.com/AhmedOL0/ProcureFlow/tree/main/backend/src/test/java/com/procureflow) · [CI](https://github.com/AhmedOL0/ProcureFlow/actions)
 
 ### OdemLab
 
-**Zorium internship · team of four · 2026**
+I worked on OdemLab during my internship at Zorium, in a team of four. It's a skincare commerce platform. My work was mostly the order flow: server-side pricing, explicit order states, and idempotency so a duplicate submission doesn't create a second order. I also built parts of the storefront and back office, plus Flyway migrations and admin notifications.
 
-Skincare commerce platform: backend business modules, web storefront and back-office. Mobile app and AI diagnosis by teammates.
-
-- **What I owned:** server-side pricing, order state machine, idempotency; storefront, product page and admin screens; Flyway migrations and admin notifications.
-- **Engineering evidence:** the OpenAPI artifact is generated and diffed in CI; the web app still imports hand-written runtime types, a documented gap. Flyway migrations replay from an empty database with duplicate-version protection.
+The backend publishes an OpenAPI artifact that CI generates and diffs. The web app still uses hand-written runtime types, which is a gap I've documented rather than hidden. Flyway migrations replay from an empty database, and a test checks for duplicate versions.
 
 `Spring Boot` `Next.js/React` `PostgreSQL/Redis` `OpenAPI` `Flyway` `GCP`
 
-[Case study →](https://ahmedol0.github.io/work/odemlab/)
+[Case study](https://ahmedol0.github.io/work/odemlab/)
 
 ### Smart Campus
 
-**Team of four · 2026**
-
-Flutter campus app with QR room sheets, an AR view, timetable, bookings, moderated announcements and incident reports across three roles.
+A Flutter campus app I built with three teammates. It has QR room sheets, an AR view, a timetable, room bookings, moderated announcements, and incident reports, with separate flows for three roles.
 
 `Flutter` `Firebase/Firestore` `ARCore/ARKit`
 
-[Case study →](https://ahmedol0.github.io/work/smart-campus/)
+[Case study](https://ahmedol0.github.io/work/smart-campus/)
 
-All seven case studies are on the [portfolio work section](https://ahmedol0.github.io/#work).
+The other four projects are on the [portfolio work section](https://ahmedol0.github.io/#work).
 
 ## Experience
 
-**Zorium · Full-Stack Developer Intern** · Jun-Sep 2026 · Agadir
+**Zorium, Full-Stack Developer Intern** (Jun-Sep 2026, Agadir)
 
-OdemLab skincare commerce platform, team of four. Backend order flow, storefront and back-office, Flyway migrations and admin notifications.
+I joined Zorium for my end-of-year internship and worked on OdemLab with three other developers. My main work was the order flow and the web storefront, plus Flyway migrations and admin notifications.
 
-**MOUSSA SOFT · Full-Stack Developer Intern** · Jul-Sep 2025 · Remote
+**MOUSSA SOFT, Full-Stack Developer Intern** (Jul-Sep 2025, Remote)
 
-MediCare clinic management: specialty search, online booking, schedules and patient records across patient, doctor and admin roles. Slot checks prevent double bookings at write time.
+I worked on MediCare, a clinic management app. Patients search by specialty and book appointments, doctors manage their schedules, and admins manage patient records. Slot checks at write time stop double bookings.
 
-**MOUSSA SOFT · Embedded Developer Intern** · Mar-Jun 2024 · Agadir
+**MOUSSA SOFT, Embedded Developer Intern** (Mar-Jun 2024, Agadir)
 
-Cane counting system with ESP8266, laser sensor, OLED display and a PHP/MySQL Wi-Fi dashboard.
+I built a cane counting system with an ESP8266, a laser distance sensor, an OLED display, and a PHP/MySQL dashboard.
 
-**Univers Architecture Maroc · QA Automation Intern** · Jun-Aug 2023
+**Univers Architecture Maroc, QA Automation Intern** (Jun-Aug 2023)
 
-Replaced manual tests with Selenium suites replayed on every release, with one change point per UI change.
+I replaced manual regression tests with Selenium suites that ran on every release. Page objects meant a UI change only had to be made in one place.
 
-## Proof
+## A few things you can check
 
-- **Public code:** ProcureFlow is a public repository with architecture decisions, tenant-isolation documentation, contract CI and integration tests.
-- **Private projects:** OdemLab and Smart Campus do not have public repositories; their case studies document my role, architecture and quality evidence.
-- **Portfolio quality gates:** 608 Playwright checks across Chromium, Firefox, WebKit and mobile Chrome; 0 serious/critical axe violations; live Lighthouse on 13 December 2026: 95 mobile / 100 desktop performance, with accessibility and SEO at 100 in both; crawlable no-JS fallback.
+ProcureFlow is public. You can read the architecture docs, the tenant-isolation notes, and the CI configuration. OdemLab and Smart Campus are private, so their case studies explain what I did and what I can show.
 
-## How I build
+The portfolio has 608 Playwright checks across Chromium, Firefox, WebKit, and mobile Chrome. An axe scan finds no serious or critical issues. A live Lighthouse run on 13 December 2026 scored 95 mobile and 100 desktop for performance, with 100 for accessibility and SEO in both. There is also a crawlable no-JS fallback.
 
-- **Contracts first:** OpenAPI-generated Angular types on ProcureFlow, server-side pricing and totals, explicit error states.
-- **Tests gate the build:** JUnit 5, Testcontainers, ArchUnit and Playwright in CI.
-- **Deploy with a rollback path:** Docker builds, Cloud Run revisions and health checks; rollback stays possible.
-- **Accessible by default:** semantic HTML, visible focus, reduced motion, 44px targets and layouts from 320px to desktop.
-- **Evidence over claims:** each case study separates my contribution from teammates' work and states what was verified.
+## How I work
 
-## Toolbox
+I like APIs that are written down and frontend types that come from them. I test the money and permission paths, not only the happy path. I try to leave a way back if a deploy goes wrong, and I care about keyboard and screen-reader behavior because it is easy to get wrong.
 
-- **Backend:** Java 21 · Spring Boot · Spring Security · PostgreSQL · MongoDB · Redis · Flyway · OpenAPI
-- **Frontend and mobile:** Angular · React · Next.js · TypeScript · Flutter · Firebase
-- **Delivery and quality:** Docker · Google Cloud Run · GitHub Actions · Playwright · JUnit 5 · Testcontainers · ArchUnit
+## Tools I use
+
+**Backend:** Java 21, Spring Boot, Spring Security, PostgreSQL, MongoDB, Redis, Flyway, OpenAPI
+
+**Frontend and mobile:** Angular, React, Next.js, TypeScript, Flutter, Firebase
+
+**Delivery and quality:** Docker, Google Cloud Run, GitHub Actions, Playwright, JUnit 5, Testcontainers, ArchUnit
 
 ## Education
 
-- **ENSIASD, Ibn Zohr University** · Engineering cycle, Software Engineering · 2024-2027
-- **EST Oujda** · DUT, Embedded Computer Engineering · 2022-2024 · with honors
+**ENSIASD, Ibn Zohr University** (2024-2027)
+
+Engineering cycle, Software Engineering.
+
+**EST Oujda** (2022-2024)
+
+DUT, Embedded Computer Engineering, with honors.
 
 ## CV
 
-- [Full-stack CV — English](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_EN.pdf) · [CV full-stack — français](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_FR.pdf)
-- [QA-focused CV — English](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_EN.pdf) · [CV QA — français](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_FR.pdf)
+- [Full-stack CV (English)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_EN.pdf)
+- [CV full-stack (français)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_FR.pdf)
+- [QA-focused CV (English)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_EN.pdf)
+- [CV QA (français)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_FR.pdf)
 
 ## Contact
 
 [Portfolio](https://ahmedol0.github.io) · [Email](mailto:ahmedouarrali12@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-ouarrali) · [GitHub](https://github.com/AhmedOL0)
-
----
-
-<p align="center"><sub>Java/Spring Boot backend, product-minded. Evidence over claims.</sub></p>
