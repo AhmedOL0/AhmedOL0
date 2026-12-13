@@ -82,7 +82,7 @@ I replaced manual regression tests with Selenium suites that ran on every releas
 
 ProcureFlow is public. You can read the architecture docs, the tenant-isolation notes, and the CI configuration. OdemLab and Smart Campus are private, so their case studies explain what I did and what I can show.
 
-The portfolio has 608 Playwright checks across Chromium, Firefox, WebKit, and mobile Chrome. An axe scan finds no serious or critical issues. A live Lighthouse run on 13 December 2026 scored 95 mobile and 100 desktop for performance, with 100 for accessibility and SEO in both. There is also a crawlable no-JS fallback.
+The portfolio has 616 Playwright checks across Chromium, Firefox, WebKit, and mobile Chrome. An axe scan finds no serious or critical issues. A live Lighthouse run on 13 December 2026 scored 95 mobile and 100 desktop for performance, with 100 for accessibility and SEO in both. There is also a crawlable no-JS fallback.
 
 ## How I work
 
