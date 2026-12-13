@@ -52,7 +52,7 @@ Replaced manual tests with Selenium suites replayed on every release, with one c
 Skincare commerce platform: backend business modules, web storefront and back-office. Mobile app and AI diagnosis by teammates.
 
 - **What I owned:** server-side pricing, order state machine, idempotency; storefront, product page and admin screens; Flyway migrations and admin notifications.
-- **Engineering evidence:** OpenAPI-generated frontend types with CI failing on drift; Flyway migrations replay from an empty database with duplicate-version protection.
+- **Engineering evidence:** the OpenAPI artifact is generated and diffed in CI; the web app still imports hand-written runtime types, a documented gap. Flyway migrations replay from an empty database with duplicate-version protection.
 
 `Spring Boot` `Next.js/React` `PostgreSQL/Redis` `OpenAPI` `Flyway` `GCP`
 
@@ -60,12 +60,13 @@ Skincare commerce platform: backend business modules, web storefront and back-of
 
 ### ProcureFlow
 
-**Full-stack · [v0.1.0](https://github.com/AhmedOL0/ProcureFlow/releases/tag/v0.1.0) · 2026**
+**Solo full-stack · [v0.1.0](https://github.com/AhmedOL0/ProcureFlow/releases/tag/v0.1.0) tagged 29 November 2026 · unsigned RC**
 
 Multi-tenant B2B procurement platform: suppliers, requests, approvals, budgets, orders and invoices, with an AI copilot that cites workspace data.
 
 - **What I owned:** tenant isolation, stepped approval workflow with bounded delegation, atomic budget reservation, JWT refresh-token rotation.
-- **Engineering evidence:** cross-tenant access returns 404, never 403; 236 integration tests plus 87 unit/ArchUnit tests; JaCoCo line and branch floors enforced in CI; frontend types generated from the API contract.
+- **Engineering evidence at v0.1.0:** cross-tenant access returns 404, never 403; 236 integration + 87 unit/ArchUnit tests; JaCoCo line and branch floors enforced in CI; Angular types generated from the API contract.
+- **Current main:** post-tag hardening and Java 25 LTS / Spring Boot 4.1 modernization; the suite now reports 247 integration + 90 unit/ArchUnit tests. No newer tag or release candidate exists.
 
 `Spring Boot` `Angular` `PostgreSQL/MongoDB` `JWT rotation` `Docker`
 
@@ -87,15 +88,15 @@ The full set of seven project dossiers is on the [portfolio](https://ahmedol0.gi
 
 - **Public code:** ProcureFlow is a public repository with architecture decisions, tenant-isolation documentation, contract CI and integration tests.
 - **Private projects:** OdemLab and Smart Campus do not have public repositories; their case studies document my role, architecture and quality evidence.
-- **Portfolio quality gates:** 596 Playwright checks across Chromium, Firefox, WebKit and mobile Chrome; 0 serious/critical axe violations; local Lighthouse baseline of 100/100 unthrottled and 89/100 under mobile throttling; crawlable no-JS fallback.
+- **Portfolio quality gates:** 608 Playwright checks across Chromium, Firefox, WebKit and mobile Chrome; 0 serious/critical axe violations; live Lighthouse on 13 December 2026: 95 mobile / 100 desktop performance, with accessibility and SEO at 100 in both; crawlable no-JS fallback.
 
 [Open the portfolio →](https://ahmedol0.github.io)
 
 ## How I build
 
-- **Contracts first:** OpenAPI-generated frontend types, server-side pricing and totals, explicit error states.
+- **Contracts first:** OpenAPI-generated Angular types on ProcureFlow, server-side pricing and totals, explicit error states.
 - **Tests gate the build:** JUnit 5, Testcontainers, ArchUnit and Playwright in CI.
-- **Deploy with a rollback path:** Docker builds, Cloud Run revisions and health checks; zero-downtime deploys.
+- **Deploy with a rollback path:** Docker builds, Cloud Run revisions and health checks; rollback stays possible.
 - **Accessible by default:** semantic HTML, visible focus, reduced motion, 44px targets and layouts from 320px to desktop.
 - **Evidence over claims:** each case study separates my contribution from teammates' work and states what was verified.
 
