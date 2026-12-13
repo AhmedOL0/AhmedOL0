@@ -1,6 +1,11 @@
 <p align="center">
   <a href="https://ahmedol0.github.io">
-    <img src="assets/profile-banner.png" alt="Ahmed Ouarrali, Java 21 / Spring Boot full-stack engineer. Open for a PFE internship in 2027." width="100%">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile-banner-mobile-dark.png">
+      <source media="(max-width: 600px)" srcset="assets/profile-banner-mobile.png">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.png">
+      <img src="assets/profile-banner.png" alt="Ahmed Ouarrali, Java 21 / Spring Boot full-stack engineer. Open for a PFE internship, February-June 2027." width="100%">
+    </picture>
   </a>
 </p>
 
