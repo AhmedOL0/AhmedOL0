@@ -4,7 +4,7 @@
       <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile-banner-mobile-dark.png">
       <source media="(max-width: 600px)" srcset="assets/profile-banner-mobile.png">
       <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.png">
-      <img src="assets/profile-banner.png" alt="Ahmed Ouarrali, Java 21 / Spring Boot full-stack engineer. Open for a PFE internship, February-June 2027." width="100%">
+      <img src="assets/profile-banner.png" alt="Ahmed Ouarrali, Java / Spring Boot full-stack engineer. Open for a PFE internship, February-June 2027." width="100%">
     </picture>
   </a>
 </p>
@@ -29,11 +29,11 @@ Outside code, I train at a martial arts gym and keep small projects on GitHub.
 
 ### ProcureFlow
 
-I built ProcureFlow on my own over 52 days (340+ commits). It's a multi-tenant procurement platform with suppliers, purchase requests, approvals, budgets, orders, invoices, and an AI copilot that answers with citations from the workspace.
+I built ProcureFlow on my own over 52 days (378 non-Dependabot commits). It's a multi-tenant procurement platform with suppliers, purchase requests, approvals, budgets, orders, invoices, and an AI copilot that answers with citations from the workspace.
 
 The part I'm most proud of is tenant isolation. A cross-tenant request gets a 404, not a 403 that confirms the record exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
 
-v0.1.0 is a tagged, unsigned release candidate from 29 November 2026. At that tag the backend had 236 integration tests and 87 unit/ArchUnit tests, with JaCoCo line and branch minimums enforced in CI. Since then, main has moved to Java 25 LTS and Spring Boot 4.1 and now reports 247 integration tests and 90 unit/ArchUnit tests. There is no newer tag or release candidate.
+v0.1.0 is a tagged, unsigned release candidate from 29 November 2026. At that tag the backend had 236 integration tests and 87 unit/ArchUnit tests, with JaCoCo line and branch minimums enforced in CI. Main at 70d5e50 now runs on Java 25 LTS and Spring Boot 4.1.3 and reports 247 integration tests and 123 unit/ArchUnit tests. The QA-craft pass rates the automated quality CLEAN and recommends NO-GO for production, because rollback, staging smoke, live provider proof and fresh performance evidence are still unverified. There is no newer tag or release candidate.
 
 `Spring Boot` `Angular` `PostgreSQL/MongoDB` `JWT rotation` `Docker`
 
@@ -44,7 +44,7 @@ v0.1.0 is a tagged, unsigned release candidate from 29 November 2026. At that ta
 
 I worked on OdemLab during my internship at Zorium, in a team of four. It's a skincare commerce platform. My work was mostly the order flow: server-side pricing, explicit order states, and idempotency so a duplicate submission doesn't create a second order. I also built parts of the storefront and back office, plus Flyway migrations and admin notifications.
 
-The backend publishes an OpenAPI artifact that CI generates and diffs. The web app still uses hand-written runtime types, which is a gap I've documented rather than hidden. Flyway migrations replay from an empty database, and a test checks for duplicate versions.
+The backend publishes an OpenAPI artifact that CI generates and diffs. The web app now derives its runtime types from the generated schemas, 52 DTOs in total (PR #43), and the api-contract CI job fails on drift. Two gaps remain open and documented: ArchUnit still locks layers rather than modules, and Redis is shared state rather than a cache. Flyway migrations replay from an empty database, and a test checks for duplicate versions.
 
 `Spring Boot` `Next.js/React` `PostgreSQL/Redis` `OpenAPI` `Flyway` `GCP`
 
@@ -90,7 +90,7 @@ I like APIs that are written down and frontend types that come from them. I test
 
 ## Tools I use
 
-**Backend:** Java 21, Spring Boot, Spring Security, PostgreSQL, MongoDB, Redis, Flyway, OpenAPI
+**Backend:** Java, Spring Boot, Spring Security, PostgreSQL, MongoDB, Redis, Flyway, OpenAPI
 
 **Frontend and mobile:** Angular, React, Next.js, TypeScript, Flutter, Firebase
 
