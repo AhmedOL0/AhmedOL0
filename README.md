@@ -25,9 +25,9 @@ I'm in my final year of software engineering at ENSIASD, Ibn Zohr University. Ou
 
 ```yaml
 now:
-  building: ProcureFlow (v0.1.0 release candidate)
+  building: ProcureFlow (v0.1.0 release candidate; production gates open)
   studying: Software Engineering, ENSIASD (2027)
-  looking_for: PFE internship, Feb-Jun 2027
+  looking_for: final-year engineering internship (PFE), Feb-Jun 2027
   based_in: Morocco, UTC+1
   open_to: backend or full-stack, Morocco or Europe
   work_mode: on-site or remote
@@ -37,17 +37,17 @@ now:
 
 ### ProcureFlow
 
-**Solo build · 52 days · 382 non-Dependabot commits**
+**Solo build · 52-day initial build · 382 non-Dependabot commits**
 
-ProcureFlow is a multi-tenant procurement platform with suppliers, purchase requests, approvals, budgets, orders, invoices, and an AI copilot that answers with citations from the workspace.
+ProcureFlow is a multi-tenant procurement platform with suppliers, purchase requests, approvals, budgets, orders, invoices, and an AI copilot that answers with citations from the workspace (disabled by default, no live provider proof yet).
 
 The part I'm most proud of is tenant isolation. A cross-tenant request gets a 404, not a 403 that confirms the record exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
 
-v0.1.0 is the release candidate I tagged on 29 November 2026. It is still unsigned, and there is no newer tag. A lot has changed on main since then: Java 25 LTS, Spring Boot 4.1.3, 248 integration tests and 150 unit/ArchUnit tests. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
+v0.1.0 is the release candidate I tagged on 29 November 2026; it is unsigned and there is no newer tag. A lot has changed on main since then: Java 25 LTS, Spring Boot 4.1.3, 248 integration tests and 150 unit/ArchUnit tests. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
 
-The QA-craft pass rates the automated quality checks CLEAN and recommends NO-GO for production. Rollback, staging smoke, live provider proof and fresh performance evidence are still unverified. There is no newer tag or release candidate.
+The QA-craft pass rates automated quality CLEAN and recommends NO-GO for production: rollback, staging smoke, live provider proof and fresh performance evidence remain unverified.
 
-`Spring Boot` `Angular` `PostgreSQL/MongoDB` `JWT rotation` `Docker`
+`Java 25` `Spring Boot 4.1.3` `Angular 21` `PostgreSQL` `MongoDB` `Spring Security` `Docker`
 
 [Case study and 59-second demo](https://ahmedol0.github.io/work/procureflow/) · [Repository](https://github.com/AhmedOL0/ProcureFlow)<br>
 [Architecture](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md) · [Tenant isolation](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md) · [Tests](https://github.com/AhmedOL0/ProcureFlow/tree/main/backend/src/test/java/com/procureflow) · [CI](https://github.com/AhmedOL0/ProcureFlow/actions)
@@ -58,7 +58,7 @@ The QA-craft pass rates the automated quality checks CLEAN and recommends NO-GO 
 
 OdemLab is a skincare commerce platform. My work was mostly the order flow: server-side pricing, explicit order states, and idempotency so a duplicate submission doesn't create a second order. I also built parts of the storefront and back office, plus Flyway migrations and admin notifications.
 
-The backend publishes an OpenAPI artifact that CI generates and diffs. The web app now derives its runtime types from the generated schemas, 52 DTOs in total (PR #43), and the api-contract CI job fails on drift.
+The backend publishes an OpenAPI artifact that CI generates and diffs. The web app now imports TypeScript API types generated from the schemas, 52 DTOs in total (PR #43), and the api-contract CI job fails on drift.
 
 Two gaps remain open and documented: ArchUnit still locks layers rather than modules, and Redis is shared state rather than a cache. Flyway migrations replay from an empty database, and a test checks for duplicate versions.
 
@@ -111,11 +111,13 @@ I replaced manual regression tests with Selenium suites that ran on every releas
 
 ## Tools I use
 
-**Backend:** Java, Spring Boot, Spring Security, PostgreSQL, MongoDB, Redis, Flyway, OpenAPI
+**Core backend:** Java, Spring Boot, Spring Security, SQL, PostgreSQL, REST APIs, OpenAPI
 
-**Frontend and mobile:** Angular, React, Next.js, TypeScript, Flutter, Firebase
+**Frontend and mobile:** Angular, TypeScript, React, Next.js, Flutter
 
-**Delivery and quality:** Docker, Google Cloud Run, GitHub Actions, Playwright, JUnit 5, Testcontainers, ArchUnit
+**Data and infrastructure:** MongoDB, Redis, Docker, Google Cloud Run, Flyway, Firebase
+
+**Testing and quality:** JUnit 5, Testcontainers, ArchUnit, Playwright, GitHub Actions
 
 ## Education
 
@@ -134,6 +136,6 @@ DUT, Embedded Computer Engineering, with honors.
 - [QA-focused CV (English)](CV_Ahmed_Ouarrali_QA_EN.pdf)
 - [CV QA (français)](CV_Ahmed_Ouarrali_QA_FR.pdf)
 
-Email is the fastest way to reach me. I'm looking for a PFE internship from February to June 2027.
+Email is the fastest way to reach me.
 
 [Portfolio](https://ahmedol0.github.io) · [Email](mailto:ahmedouarrali12@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-ouarrali) · [GitHub](https://github.com/AhmedOL0)
