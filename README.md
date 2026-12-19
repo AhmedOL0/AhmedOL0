@@ -28,7 +28,7 @@ now:
   building: ProcureFlow (v0.1.0 release candidate; production gates open)
   studying: Software Engineering, ENSIASD (2027)
   looking_for: final-year engineering internship (PFE), Feb-Jun 2027
-  based_in: Morocco, UTC+1
+  based_in: Morocco
   open_to: backend or full-stack, Morocco or Europe
   work_mode: on-site or remote
 ```
