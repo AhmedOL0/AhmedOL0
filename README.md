@@ -25,7 +25,7 @@ I'm in my final year of software engineering at ENSIASD, Ibn Zohr University. Ou
 
 ```yaml
 now:
-  building: ProcureFlow (v0.1.0 release candidate; production gates open)
+  building: ProcureFlow (v0.1.0 unsigned release candidate; production readiness: NO-GO)
   studying: Software Engineering, ENSIASD (2027)
   looking_for: final-year engineering internship (PFE), Feb-Jun 2027
   based_in: Morocco
@@ -39,13 +39,13 @@ now:
 
 **Solo build · 52-day initial build · 382 non-Dependabot commits**
 
-ProcureFlow is a multi-tenant procurement platform with suppliers, purchase requests, approvals, budgets, orders, invoices, and an AI copilot that answers with citations from the workspace (disabled by default, no live provider proof yet).
+ProcureFlow is a multi-tenant procurement platform with suppliers, purchase requests, approvals, budgets, orders, invoices, and an AI copilot designed to answer questions with citations from workspace data. Its provider integration is disabled by default and has not been verified against a live provider.
 
 The part I'm most proud of is tenant isolation. A cross-tenant request gets a 404, not a 403 that confirms the record exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
 
 v0.1.0 is the release candidate I tagged on 29 November 2026; it is unsigned and there is no newer tag. A lot has changed on main since then: Java 25 LTS, Spring Boot 4.1.3, 248 integration tests and 150 unit/ArchUnit tests. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
 
-The QA-craft pass rates automated quality CLEAN and recommends NO-GO for production: rollback, staging smoke, live provider proof and fresh performance evidence remain unverified.
+The QA-craft review rates the automated checks CLEAN but recommends NO-GO for production: rollback, staging smoke, live provider proof and fresh performance evidence remain unverified.
 
 `Java 25` `Spring Boot 4.1.3` `Angular 21` `PostgreSQL` `MongoDB` `Spring Security` `Docker`
 
@@ -82,7 +82,7 @@ The other four projects are on the [portfolio work section](https://ahmedol0.git
 
 - ProcureFlow is public. You can read the [architecture docs](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md), the [tenant-isolation notes](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md), and the [CI configuration](https://github.com/AhmedOL0/ProcureFlow/actions).
 - OdemLab and Smart Campus are private, so their case studies explain what I did and what I can show.
-- The portfolio has 616 Playwright checks across Chromium, Firefox, WebKit, and mobile Chrome. An axe scan finds no serious or critical issues. A live Lighthouse run on 13 December 2026 scored 95 mobile and 100 desktop for performance, with 100 for accessibility and SEO in both. There is also a crawlable no-JS fallback.
+- The portfolio website itself has 616 Playwright checks across Chromium, Firefox, WebKit, and mobile Chrome. An axe scan finds no serious or critical issues. A live Lighthouse run on 13 December 2026 scored 95 mobile and 100 desktop for performance, with 100 for accessibility and SEO in both. There is also a crawlable no-JS fallback.
 
 ## Experience
 
@@ -100,7 +100,7 @@ I built a cane counting system with an ESP8266, a laser distance sensor, an OLED
 
 **Univers Architecture Maroc, QA Automation Intern** (Jun-Aug 2023)
 
-I replaced manual regression tests with Selenium suites that ran on every release. Page objects meant a UI change only had to be made in one place.
+I replaced manual regression tests with Selenium suites that ran on every release. The Page Object Model centralized selectors and UI interactions, so an interface change had one place to be maintained.
 
 ## How I work
 
