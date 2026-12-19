@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://ahmedol0.github.io"><strong>Portfolio</strong></a> ·
-  <a href="https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_EN.pdf">CV (EN)</a> ·
+  <a href="assets/CV_Ahmed_Ouarrali_EN.pdf">CV (EN)</a> ·
   <a href="https://github.com/AhmedOL0/ProcureFlow">ProcureFlow</a> ·
   <a href="https://www.linkedin.com/in/ahmed-ouarrali">LinkedIn</a> ·
   <a href="mailto:ahmedouarrali12@gmail.com">Email</a>
@@ -129,10 +129,10 @@ DUT, Embedded Computer Engineering, with honors.
 
 ## CV and contact
 
-- [Full-stack CV (English)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_EN.pdf)
-- [CV full-stack (français)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_FR.pdf)
-- [QA-focused CV (English)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_EN.pdf)
-- [CV QA (français)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_FR.pdf)
+- [Full-stack CV (English)](assets/CV_Ahmed_Ouarrali_EN.pdf)
+- [CV full-stack (français)](assets/CV_Ahmed_Ouarrali_FR.pdf)
+- [QA-focused CV (English)](assets/CV_Ahmed_Ouarrali_QA_EN.pdf)
+- [CV QA (français)](assets/CV_Ahmed_Ouarrali_QA_FR.pdf)
 
 Email is the fastest way to reach me. I'm looking for a PFE internship from February to June 2027.
 
