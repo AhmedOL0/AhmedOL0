@@ -43,7 +43,7 @@ ProcureFlow is a multi-tenant procurement platform with suppliers, purchase requ
 
 The part I'm most proud of is tenant isolation. A cross-tenant request gets a 404, not a 403 that confirms the record exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
 
-v0.1.0 is a tagged, unsigned release candidate from 29 November 2026. At that tag the backend had 236 integration tests and 87 unit/ArchUnit tests, with JaCoCo line and branch minimums enforced in CI. Main at [368add3](https://github.com/AhmedOL0/ProcureFlow/commit/368add3) now runs on Java 25 LTS and Spring Boot 4.1.3 and reports 248 integration tests and 150 unit/ArchUnit tests after a local rerun on 19 December 2026; the 17 December full verify at [70d5e50](https://github.com/AhmedOL0/ProcureFlow/commit/70d5e50) reported 247 integration and 123 unit tests. The suite includes 18 two-thread race tests across 12 integration-test classes.
+v0.1.0 is the release candidate I tagged on 29 November 2026. It is still unsigned, and there is no newer tag. A lot has changed on main since then: Java 25 LTS, Spring Boot 4.1.3, 248 integration tests and 150 unit/ArchUnit tests. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
 
 The QA-craft pass rates the automated quality checks CLEAN and recommends NO-GO for production. Rollback, staging smoke, live provider proof and fresh performance evidence are still unverified. There is no newer tag or release candidate.
 
