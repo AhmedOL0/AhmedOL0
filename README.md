@@ -1,17 +1,17 @@
 <p align="center">
   <a href="https://ahmedol0.github.io">
     <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile-banner-mobile-dark.png">
-      <source media="(max-width: 600px)" srcset="assets/profile-banner-mobile.png">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.png">
-      <img src="assets/profile-banner.png" alt="Ahmed Ouarrali, Java / Spring Boot full-stack engineer. Open for a PFE internship, February-June 2027." width="100%">
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile-banner-mobile-dark.png">
+      <source media="(max-width: 600px)" srcset="profile-banner-mobile.png">
+      <source media="(prefers-color-scheme: dark)" srcset="profile-banner-dark.png">
+      <img src="profile-banner.png" alt="Ahmed Ouarrali, Java / Spring Boot full-stack engineer. Open for a PFE internship, February-June 2027" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://ahmedol0.github.io"><strong>Portfolio</strong></a> ·
-  <a href="https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_EN.pdf">CV (EN)</a> ·
+  <a href="CV_Ahmed_Ouarrali_EN.pdf">CV (EN)</a> ·
   <a href="https://github.com/AhmedOL0/ProcureFlow">ProcureFlow</a> ·
   <a href="https://www.linkedin.com/in/ahmed-ouarrali">LinkedIn</a> ·
   <a href="mailto:ahmedouarrali12@gmail.com">Email</a>
@@ -129,10 +129,10 @@ DUT, Embedded Computer Engineering, with honors.
 
 ## CV and contact
 
-- [Full-stack CV (English)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_EN.pdf)
-- [CV full-stack (français)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_FR.pdf)
-- [QA-focused CV (English)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_EN.pdf)
-- [CV QA (français)](https://ahmedol0.github.io/assets/CV_Ahmed_Ouarrali_QA_FR.pdf)
+- [Full-stack CV (English)](CV_Ahmed_Ouarrali_EN.pdf)
+- [CV full-stack (français)](CV_Ahmed_Ouarrali_FR.pdf)
+- [QA-focused CV (English)](CV_Ahmed_Ouarrali_QA_EN.pdf)
+- [CV QA (français)](CV_Ahmed_Ouarrali_QA_FR.pdf)
 
 Email is the fastest way to reach me. I'm looking for a PFE internship from February to June 2027.
 
