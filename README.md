@@ -19,7 +19,7 @@
 
 ---
 
-I'm Ahmed Ouarrali, a Java / Spring Boot full-stack engineer. Most of my work is backend: tenant boundaries, approvals, budgets, permissions and the tests around them. I pair that with Angular or React frontends, and my QA background is why testing starts early in my projects.
+I'm Ahmed Ouarrali, a Java / Spring Boot full-stack engineer. Most of my work is backend: tenant isolation, approvals, budgets, permissions and the tests around them. I pair that with Angular or React frontends, and my QA background is why testing starts early in my projects.
 
 I'm in my final year of software engineering at ENSIASD, Ibn Zohr University. Outside code, I train at a martial arts gym and keep small projects on GitHub. My portfolio and CVs are in English and French.
 
@@ -43,9 +43,9 @@ ProcureFlow is a multi-tenant procurement platform with suppliers, purchase requ
 
 The part I'm most proud of is tenant isolation. A cross-tenant request gets a 404, not a 403 that confirms the record exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
 
-v0.1.0 is the release candidate I tagged on 29 November 2026; it is unsigned and there is no newer tag. A lot has changed on main since then: Java 25 LTS, Spring Boot 4.1.3, 248 integration tests and 150 unit/ArchUnit tests. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
+v0.1.0 is the release candidate I tagged on 29 November 2026; it is unsigned and there is no newer tag. Since that tag, `main` has advanced to Java 25 LTS and Spring Boot 4.1.3, with 248 integration tests and 150 unit/ArchUnit tests in the latest local rerun. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
 
-The QA-craft review rates the automated checks CLEAN but recommends NO-GO for production: rollback, staging smoke, live provider proof and fresh performance evidence remain unverified.
+The QA-craft review rates automated quality CLEAN. Production gates remain open: rollback verification, a staging smoke test, live AI-provider verification and fresh performance evidence.
 
 `Java 25` `Spring Boot 4.1.3` `Angular 21` `PostgreSQL` `MongoDB` `Spring Security` `Docker`
 
@@ -60,7 +60,7 @@ OdemLab is a skincare commerce platform. My work was mostly the order flow: serv
 
 The backend publishes an OpenAPI artifact that CI generates and diffs. The web app now imports TypeScript API types generated from the schemas, 52 DTOs in total (PR #43), and the api-contract CI job fails on drift.
 
-Two gaps remain open and documented: ArchUnit still locks layers rather than modules, and Redis is shared state rather than a cache. Flyway migrations replay from an empty database, and a test checks for duplicate versions.
+Two documented architecture follow-ups remain: ArchUnit enforces layer boundaries rather than module-level dependencies, and Redis currently serves shared application state rather than a caching layer. Separately, Flyway migrations replay from an empty database, with a test guarding against duplicate migration versions.
 
 `Spring Boot` `Next.js/React` `PostgreSQL/Redis` `OpenAPI` `Flyway` `GCP`
 
@@ -68,7 +68,7 @@ Two gaps remain open and documented: ArchUnit still locks layers rather than mod
 
 ### Smart Campus
 
-**Team of four · Flutter · Firebase**
+**Team of four · My contribution: Flutter mobile app**
 
 A campus app with QR room sheets, an AR view, a timetable, room bookings, moderated announcements, and incident reports, with separate flows for three roles.
 
