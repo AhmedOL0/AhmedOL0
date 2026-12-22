@@ -43,7 +43,7 @@ ProcureFlow is a multi-tenant procurement platform with suppliers, purchase requ
 
 The part I'm most proud of is tenant isolation. A cross-tenant request gets a 404, not a 403 that confirms the record exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
 
-v0.1.0 is the release candidate I tagged on 29 November 2026; it is unsigned and there is no newer tag. Since that tag, `main` has advanced to Java 25 LTS and Spring Boot 4.1.3, with 248 integration tests and 150 unit/ArchUnit tests in the latest local rerun. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
+v0.1.0 is the release candidate I tagged on 29 November 2026; it is unsigned and there is no newer tag. Since that tag, `main` has advanced to Java 25 LTS and Spring Boot 4.1.3, with 248 integration tests and 150 unit/ArchUnit tests in the local rerun of 19 December 2026. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
 
 The QA-craft review rates automated quality CLEAN. Production gates remain open: rollback verification, a staging smoke test, live AI-provider verification and fresh performance evidence.
 
@@ -82,7 +82,7 @@ The other four projects are on the [portfolio work section](https://ahmedol0.git
 
 - ProcureFlow is public. You can read the [architecture docs](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md), the [tenant-isolation notes](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md), and the [CI configuration](https://github.com/AhmedOL0/ProcureFlow/actions).
 - OdemLab and Smart Campus are private, so their case studies explain what I did and what I can show.
-- The portfolio website itself has 616 Playwright checks across Chromium, Firefox, WebKit, and mobile Chrome. An axe scan finds no serious or critical issues. A live Lighthouse run on 13 December 2026 scored 95 mobile and 100 desktop for performance, with 100 for accessibility and SEO in both. There is also a crawlable no-JS fallback.
+- The portfolio website itself has 688 Playwright checks across Chromium, Firefox, WebKit, and mobile Chrome. An axe scan finds no serious or critical issues. A live Lighthouse run on 13 December 2026 scored 95 mobile and 100 desktop for performance, with 100 for accessibility and SEO in both. There is also a crawlable no-JS fallback and an A4 print dossier.
 
 ## Experience
 
