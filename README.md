@@ -41,7 +41,7 @@ now:
 
 ProcureFlow is a multi-tenant procurement platform with suppliers, purchase requests, approvals, budgets, orders, invoices, and an AI copilot designed to answer questions with citations from workspace data. Its provider integration is disabled by default and has not been verified against a live provider.
 
-The part I'm most proud of is tenant isolation. A cross-tenant request gets a 404, not a 403 that confirms the record exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
+The part I'm most proud of is tenant isolation. Cross-tenant access returns 404, never 403, so the response does not reveal whether the requested resource exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
 
 v0.1.0 is the release candidate I tagged on 29 November 2026; it is unsigned and there is no newer tag. Since that tag, `main` has advanced to Java 25 LTS and Spring Boot 4.1.3, with 248 integration tests and 150 unit/ArchUnit tests in the local rerun of 19 December 2026. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
 
@@ -136,6 +136,4 @@ DUT, Embedded Computer Engineering, with honors.
 - [QA-focused CV (English)](CV_Ahmed_Ouarrali_QA_EN.pdf)
 - [CV QA (français)](CV_Ahmed_Ouarrali_QA_FR.pdf)
 
-Email is the fastest way to reach me.
-
-[Portfolio](https://ahmedol0.github.io) · [Email](mailto:ahmedouarrali12@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-ouarrali) · [GitHub](https://github.com/AhmedOL0)
+Email is the fastest way to reach me: [ahmedouarrali12@gmail.com](mailto:ahmedouarrali12@gmail.com).
