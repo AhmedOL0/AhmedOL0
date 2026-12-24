@@ -82,7 +82,7 @@ The other four projects are on the [portfolio work section](https://ahmedol0.git
 
 - ProcureFlow is public. You can read the [architecture docs](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md), the [tenant-isolation notes](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md), and the [CI configuration](https://github.com/AhmedOL0/ProcureFlow/actions).
 - OdemLab and Smart Campus are private, so their case studies explain what I did and what I can show.
-- The portfolio website itself has 700 Playwright checks across Chromium, Firefox, WebKit, and mobile Chrome. An axe scan finds no serious or critical issues. A live Lighthouse run on 13 December 2026 scored 95 mobile and 100 desktop for performance, with 100 for accessibility and SEO in both. There is also a crawlable no-JS fallback and an A4 print dossier.
+- The portfolio website itself has 720 Playwright checks across Chromium, Firefox, WebKit, and mobile Chrome. An axe scan finds no serious or critical issues. A live Lighthouse run on 13 December 2026 scored 95 mobile and 100 desktop for performance, with 100 for accessibility and SEO in both. There is also a crawlable no-JS fallback and an A4 print dossier.
 
 ## Experience
 
