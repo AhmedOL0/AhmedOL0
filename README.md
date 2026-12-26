@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://ahmedol0.github.io"><strong>Portfolio</strong></a> ·
   <a href="CV_Ahmed_Ouarrali_EN.pdf">CV (EN)</a> ·
+  <a href="CV_Ahmed_Ouarrali_FR.pdf">CV (FR)</a> ·
   <a href="https://github.com/AhmedOL0/ProcureFlow">ProcureFlow</a> ·
   <a href="https://www.linkedin.com/in/ahmed-ouarrali">LinkedIn</a> ·
   <a href="mailto:ahmedouarrali12@gmail.com">Email</a>
@@ -121,7 +122,7 @@ I replaced manual regression tests with Selenium suites that ran on every releas
 
 ## Education
 
-**ENSIASD, Ibn Zohr University** (2024-2027)
+**ENSIASD, Ibn Zohr University** (2024-2027, expected)
 
 Engineering cycle, Software Engineering.
 
