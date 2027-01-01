@@ -38,17 +38,17 @@ now:
 
 ### ProcureFlow
 
-**Solo build · 52-day initial build · 382 non-Dependabot commits**
+**Solo build · 52-day initial build · 415 non-Dependabot commits**
 
 ProcureFlow is a multi-tenant procurement platform with suppliers, purchase requests, approvals, budgets, orders, invoices, and an AI copilot designed to answer questions with citations from workspace data. Its provider integration is disabled by default and has not been verified against a live provider.
 
 The part I'm most proud of is tenant isolation. Cross-tenant access returns 404, never 403, so the response does not reveal whether the requested resource exists. Approvals move through defined steps, delegation has limits, budget is reserved inside the approval transaction, and refresh tokens rotate.
 
-v0.1.0 is the release candidate I tagged on 29 November 2026; it is unsigned and there is no newer tag. Since that tag, `main` has advanced to Java 25 LTS and Spring Boot 4.1.3, with 248 integration tests and 150 unit/ArchUnit tests in the local rerun of 19 December 2026. I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
+v0.1.0 is the release candidate I tagged on 29 November 2026; it is unsigned and there is no newer tag. Since that tag, `main` has moved to Java 25 LTS and Spring Boot 4.2.1, with post-tag hardening through 27 December 2026 that includes the jjwt/CVE-2026-142242 mitigation. The 27 December 2026 full CI verify passed 250 integration tests and 187 unit/ArchUnit tests on the backend, plus 85 Vitest and 121 Playwright runs on the frontend (643 automated tests). I also spent real time on race conditions, with 18 two-thread tests spread across 12 integration classes, because approvals and budgets are where a second request arriving at just the wrong moment can do real damage.
 
 The QA-craft review rates automated quality CLEAN. Production gates remain open: rollback verification, a staging smoke test, live AI-provider verification and fresh performance evidence.
 
-`Java 25` `Spring Boot 4.1.3` `Angular 21` `PostgreSQL` `MongoDB` `Spring Security` `Docker`
+`Java 25` `Spring Boot 4.2.1` `Angular 21` `PostgreSQL` `MongoDB` `Spring Security` `Docker`
 
 [Case study and 59-second demo](https://ahmedol0.github.io/work/procureflow/) · [Repository](https://github.com/AhmedOL0/ProcureFlow)<br>
 [Architecture](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/overview.md) · [Tenant isolation](https://github.com/AhmedOL0/ProcureFlow/blob/main/docs/architecture/multi-tenancy.md) · [Tests](https://github.com/AhmedOL0/ProcureFlow/tree/main/backend/src/test/java/com/procureflow) · [CI](https://github.com/AhmedOL0/ProcureFlow/actions)
